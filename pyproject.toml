@@ -1,0 +1,15 @@
+[project]
+name = "yolov8-obb-quantization"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ai-edge-litert>=2.1.0",
+    "onnx-graphsurgeon>=0.5.8",
+    "onnx2tf>=1.28.8",
+    "sng4onnx>=1.0.4",
+    "tensorflow>=2.20.0",
+    "tf-keras>=2.20.1",
+    "ultralytics>=8.3.243",
+]
